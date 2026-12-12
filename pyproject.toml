@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-cloud-voice-vad-router"
+version = "0.1.0"
+description = "Hybrid edge-NPU vs. cloud-frontier voice turn router combining RMS/zero-crossing VAD segmentation, complexity scoring, RTT estimates, and sub-200ms SLA policies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+edge-cloud-voice-vad-router = "edge_cloud_voice_vad_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["edge_cloud_voice_vad_router*"]
